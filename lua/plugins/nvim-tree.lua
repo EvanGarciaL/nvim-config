@@ -16,6 +16,26 @@ return {
             number = true,
             relativenumber = true,
         },
+        renderer = {
+            indent_markers = {
+                enable = true,
+                icons = {
+                    item = "├",
+                },
+            },
+        },
+        actions = {
+            change_dir = {
+                enable = true,
+                global = true,
+            },
+        },
+        update_focused_file = {
+            enable = true,
+            update_root = {
+                enable = true,
+            }
+        },
         on_attach = function(bufnr)
             local api = require("nvim-tree.api")
 

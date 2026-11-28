@@ -34,9 +34,10 @@ o.list = true
 --   nbsp = '×',
 -- }
 o.mouse = 'a'
-o.number = true
 o.rnu = true
+o.number = true
 o.scrolloff = 18
+o.scroll = 0
 o.showmode = false
 o.sidescrolloff = 3 -- Lines to scroll horizontally
 o.signcolumn = 'yes'

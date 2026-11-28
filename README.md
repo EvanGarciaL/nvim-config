@@ -22,10 +22,11 @@ This is a Neovim configuration written in Lua, using `lazy.nvim` for plugin mana
 │   │   ├── lsp.lua         # LSP & Diagnostics Setup
 │   │   └── options.lua     # User Options
 │   └── plugins             # Plugin Specs
+│       ├── colorscheme.lua # Colorscheme config (transparent)
 │       ├── fzf.lua         # fzf-lua fuzzy finder
-│       ├── gruvbox.lua     # Gruvbox colorscheme (transparent)
 │       ├── lualine.lua     # Statusline
-│       └── nvim-tree.lua   # File tree explorer
+│       ├── nvim-tree.lua   # File tree explorer
+│       └── treesitter.lua  # Tree-sitter parsers & highlighting
 └── README.md
 ```
 
@@ -39,6 +40,7 @@ Leader key is `<Space>` (`localleader` is `\`).
 
 ### File Navigation (`nvim-tree.lua` & `fzf-lua`)
 - `<leader>e` — Toggle file tree (`nvim-tree`)
+- `<C-c>` (in `nvim-tree`) — Set global `cwd` to hovered directory without re-rooting tree
 - `<leader>ff` — Find files
 - `<leader>fg` — Live grep (`ripgrep`)
 - `<leader>fb` — Open buffers
