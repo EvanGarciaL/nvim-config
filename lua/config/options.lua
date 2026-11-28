@@ -5,7 +5,6 @@ local indent = 4
 o.clipboard = 'unnamedplus'
 o.encoding = 'utf-8'
 -- opt.matchpairs = { '(:)', '{:}', '[:]', '<:>' }
-o.syntax = 'enable'
 
 -- indention
 o.autoindent = true

@@ -1,6 +1,6 @@
 # Neovim Configuration Reference
 
-This is a Neovim configuration written in Lua, using lazy.nvim for plugin management.
+This is a Neovim configuration written in Lua, using `lazy.nvim` for plugin management and Neovim's native LSP API (`vim.lsp.config` / `vim.lsp.enable`).
 
 ## Project Structure
 
@@ -9,19 +9,45 @@ This is a Neovim configuration written in Lua, using lazy.nvim for plugin manage
 ├── init.lua                # Entry Point
 ├── lazy-lock.json
 ├── lsp
-│   ├── lua_ls.lua          # LuaLS config specs
+│   ├── basedpyright.lua    # Python LSP config
+│   ├── clangd.lua          # C/C++ LSP config
+│   ├── lua_ls.lua          # LuaLS config specs
+│   └── vtsls.lua           # TypeScript/TSX/JS LSP config
 ├── lua
-│   ├── config
-│   │   ├── cmds.lua        # User-defined Commands
-│   │   ├── init.lua        # Config loader
-│   │   ├── keymappings.lua # Keymappings
-│   │   ├── lazynvim.lua    # Lazynvim Setup
-│   │   ├── lsp.lua         # LSP Setup
-│   │   └── options.lua     # User Options
-│   └── plugins             # Plugin Specs
-│       ├── gruvbox.lua
-│       └── lualine.lua
+│   ├── config
+│   │   ├── cmds.lua        # User-defined Commands
+│   │   ├── init.lua        # Config loader
+│   │   ├── keymappings.lua # Keymappings
+│   │   ├── lazynvim.lua    # Lazynvim Setup
+│   │   ├── lsp.lua         # LSP & Diagnostics Setup
+│   │   └── options.lua     # User Options
+│   └── plugins             # Plugin Specs
+│       ├── fzf.lua         # fzf-lua fuzzy finder
+│       ├── gruvbox.lua     # Gruvbox colorscheme (transparent)
+│       ├── lualine.lua     # Statusline
+│       └── nvim-tree.lua   # File tree explorer
 └── README.md
 ```
 
-##
+## Keybindings & Commands
+
+Leader key is `<Space>` (`localleader` is `\`).
+
+### General
+- `kj` (Insert) — Exit Insert mode (`<ESC>`)
+- `:ReloadConfig` — Clear cached `config.*` modules (excluding `config.lazynvim`) and re-source `init.lua`
+
+### File Navigation (`nvim-tree.lua` & `fzf-lua`)
+- `<leader>e` — Toggle file tree (`nvim-tree`)
+- `<leader>ff` — Find files
+- `<leader>fg` — Live grep (`ripgrep`)
+- `<leader>fb` — Open buffers
+- `<leader>fh` — Neovim help tags
+- `<leader>fd` — Document diagnostics
+
+### LSP (buffer-local on `LspAttach` + Neovim defaults)
+- `gd` — Go to definition
+- `<leader>fm` — Format buffer
+- `K` — Hover documentation (built-in)
+- `grn` / `gra` / `gri` / `grr` / `grt` — Rename / Code action / Implementation / References / Type definition (built-in)
+- `[d` / `]d` / `<C-w>d` — Previous / Next / Floating diagnostic (built-in)

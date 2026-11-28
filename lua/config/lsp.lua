@@ -42,9 +42,9 @@ vim.api.nvim_create_autocmd("LspAttach", {
         end
         -- Set formatting keybinding
         if client:supports_method("textDocument/formatting") then
-            vim.keymap.set("n", "<Leader>ff", function()
-                vim.lsp.buf.format({ async = true, { bufnr = ev.buf } })
-            end, { buffer = ev.buf })
+            vim.keymap.set("n", "<Leader>fm", function()
+                vim.lsp.buf.format({ async = true, bufnr = ev.buf })
+            end, { buffer = ev.buf, desc = "Format buffer" })
         end
     end,
 })
