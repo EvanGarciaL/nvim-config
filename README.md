@@ -25,6 +25,7 @@ This is a Neovim configuration written in Lua, using `lazy.nvim` for plugin mana
 │       ├── colorscheme.lua # Colorscheme config (transparent)
 │       ├── fzf.lua         # fzf-lua fuzzy finder
 │       ├── lualine.lua     # Statusline
+│       ├── mason.lua       # LSP/linter/formatter installer
 │       ├── nvim-tree.lua   # File tree explorer
 │       └── treesitter.lua  # Tree-sitter parsers & highlighting
 └── README.md
