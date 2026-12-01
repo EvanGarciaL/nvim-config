@@ -3,6 +3,9 @@ vim.lsp.enable({
     "vtsls",
     "basedpyright",
     "clangd",
+    "superhtml",
+    "emmet_language_server",
+    "marksman",
 })
 
 vim.diagnostic.config({

@@ -12,6 +12,7 @@ This is a Neovim configuration written in Lua, using `lazy.nvim` for plugin mana
 │   ├── basedpyright.lua    # Python LSP config
 │   ├── clangd.lua          # C/C++ LSP config
 │   ├── lua_ls.lua          # LuaLS config specs
+│   ├── marksman.lua        # Markdown LSP config
 │   └── vtsls.lua           # TypeScript/TSX/JS LSP config
 ├── lua
 │   ├── config
@@ -25,6 +26,7 @@ This is a Neovim configuration written in Lua, using `lazy.nvim` for plugin mana
 │       ├── colorscheme.lua # Colorscheme config (transparent)
 │       ├── fzf.lua         # fzf-lua fuzzy finder
 │       ├── lualine.lua     # Statusline
+│       ├── markview.lua    # Inline Markdown renderer
 │       ├── mason.lua       # LSP/linter/formatter installer
 │       ├── nvim-tree.lua   # File tree explorer
 │       └── treesitter.lua  # Tree-sitter parsers & highlighting
