@@ -6,6 +6,7 @@ vim.lsp.enable({
     "superhtml",
     "emmet_language_server",
     "marksman",
+    "tailwindcss",
 })
 
 vim.diagnostic.config({

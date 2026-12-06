@@ -13,6 +13,7 @@ This is a Neovim configuration written in Lua, using `lazy.nvim` for plugin mana
 │   ├── clangd.lua          # C/C++ LSP config
 │   ├── lua_ls.lua          # LuaLS config specs
 │   ├── marksman.lua        # Markdown LSP config
+│   ├── tailwindcss.lua     # Tailwind CSS LSP config
 │   └── vtsls.lua           # TypeScript/TSX/JS LSP config
 ├── lua
 │   ├── config
