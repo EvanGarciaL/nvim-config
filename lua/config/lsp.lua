@@ -7,6 +7,7 @@ vim.lsp.enable({
     "emmet_language_server",
     "marksman",
     "tailwindcss",
+    "vue_ls",
 })
 
 vim.diagnostic.config({

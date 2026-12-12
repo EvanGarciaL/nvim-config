@@ -1,3 +1,6 @@
 vim.keymap.set('i', "kj", "<ESC>")
+vim.keymap.set('t', "kj", "<C-\\><C-n>", { desc = "Exit terminal mode" })
+vim.keymap.set('n', "<leader>tn", "<cmd>tabnext<cr>", { desc = "Next tab" })
+vim.keymap.set('n', "<leader>tp", "<cmd>tabprevious<cr>", { desc = "Previous tab" })
 vim.keymap.set({ "n", "v" }, "<C-d>", "<C-d>zz")
 vim.keymap.set({ "n", "v" }, "<C-u>", "<C-u>zz")
